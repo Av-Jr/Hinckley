@@ -1,0 +1,5 @@
+$aws-base: "https://trmain-assets.s3.ap-south-1.amazonaws.com/";
+
+@function aV($file) {
+  @return url("#{$aws-base}#{$file}.mp4");
+}

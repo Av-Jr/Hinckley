@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Chrome, Edge, Safari, Opera */
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: none;
+}
+
+/* IE and Legacy Edge */
+* {
+  -ms-overflow-style: none;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  min-height: 100vh;
+  width : 100vw;
+}
+
+img,
+picture,
+video,
+canvas,
+svg{
+  display: block;
+  max-width: 100%;
+}
+
+button{
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol{
+  list-style: none;
+}
+
+table{
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+@font-face {
+  font-family: "Anton";
+  src: url("/Fonts/Anton.ttf") format("truetype");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Raleway";
+  src: url("/Fonts/Raleway.ttf") format("truetype");
+  font-style: normal;
+}
+
+.Anton{
+  font-family : Anton;
+  font-size : 30px;
+  color : white;
+}
+
+.Raleway{
+  font-family : Raleway;
+  font-size : 15px;
+  font-weight : 400;
+  color : white;
+  letter-spacing : 2px;
+}
+
+.marginC{
+  margin-left : 50px;
+  margin-right : 50px;
+}
+
+.marginT{
+  margin-top : 50px;
+  margin-bottom : 50px;
+}
+
+.marginA{
+  margin : 50px;
+}
+
+.paddingC{
+  padding-left : 50px;
+  padding-right : 50px;
+}
+
+.paddingT{
+  padding-top : 50px;
+  padding-bottom : 50px;
+}
+
+.paddingA{
+  padding: 50px;
+}

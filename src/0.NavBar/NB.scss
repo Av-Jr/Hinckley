@@ -1,0 +1,72 @@
+//flex-col
+.g{
+display : flex;
+flex-direction : column;
+align-items : center;
+}
+
+//flex-row
+
+#NBmc, .navOpt{
+  display : flex;
+  flex-direction : row;
+  align-items : center;
+}
+
+
+
+#NBmc{
+  width : 100%;
+  height : 70px;
+  
+  background: black;
+  
+  position : absolute;
+  
+  justify-content : space-between;
+  
+  .slideH{
+    cursor : pointer;
+    &::after{
+      content : "";
+      position : absolute;
+      left : 0;
+      bottom : -4px;
+      width : 100%;
+      height : 1px;
+      background : white;
+      transform : scaleX(0);
+      transform-origin : left;
+      transition : transform 0.4s ease;
+    }
+    
+    &:hover::after{
+      transform : scaleX(1);
+    }
+    
+    &:hover{
+      opacity : 90%;
+    }
+  }
+  
+  span{
+	text-align : center;
+  }
+  
+  .navOpt{
+    padding : 10px;
+    border : 1px solid white;
+    justify-content : space-around;
+    color : white;
+    width : 30%;
+    max-width : 400px;
+    
+    span{
+      position : relative;
+    }
+    
+    .icon{
+      position : relative;
+    }
+  }
+}
